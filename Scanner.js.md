@@ -1,0 +1,1 @@
+The Scanner.js will ask permission from users for camera permission, after the user gives permission, then Scan the bar code of the product. A warning will be shown after successfully scanned the bar code, the warning will show the id of the food and we use that for the FDA API to get the nutrition info. 
