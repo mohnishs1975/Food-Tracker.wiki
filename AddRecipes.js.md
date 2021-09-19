@@ -1,0 +1,1 @@
+On this page, recipes can be added manually. Users can just type in the food they want to add and it can be added and can be viewed at the "ViewRecipes page" 
