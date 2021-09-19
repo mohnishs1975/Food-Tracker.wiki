@@ -1,0 +1,1 @@
+This allows authorization to Gmail from "firebaseConfig.js". Then it can allow users to create their user name and sign in with their username and password. Users can also log out and reset their password from being sent an email. 
